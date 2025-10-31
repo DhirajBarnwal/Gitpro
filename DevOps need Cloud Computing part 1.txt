@@ -1,0 +1,121 @@
+1️⃣ What are the key characteristics of cloud computing?
+
+Answer:
+Cloud computing has five main characteristics:
+
+On-demand self-service – Users can get resources anytime.
+
+Broad network access – Accessible through the internet.
+
+Resource pooling – Shared resources among multiple users.
+
+Rapid elasticity – Can easily scale up or down.
+
+Measured service – Pay only for what you use.
+
+2️⃣ Differentiate between IaaS, PaaS, and SaaS.
+Model	Full Form	Description	Example
+IaaS	Infrastructure as a Service	Provides virtual servers and storage.	AWS EC2, Google Compute Engine
+PaaS	Platform as a Service	Provides environment for app development.	AWS Elastic Beanstalk, Heroku
+SaaS	Software as a Service	Provides ready-to-use software online.	Gmail, Zoom, Salesforce
+
+In short:
+IaaS = hardware, PaaS = platform, SaaS = software.
+
+3️⃣ What is virtualization and why is it important?
+
+Answer:
+Virtualization is the process of creating virtual versions of physical resources like servers or storage using software called a hypervisor.
+
+Importance:
+
+Saves hardware cost.
+
+Increases resource utilization.
+
+Allows running multiple OS on one system.
+
+Supports scalability and easy recovery.
+
+Example: Running both Windows and Linux on the same server using VMware.
+
+4️⃣ Name 3 major cloud providers and their specialties.
+Provider	Specialty
+Amazon Web Services (AWS)	Most mature and feature-rich cloud.
+Microsoft Azure	Great for Windows-based systems and enterprise apps.
+Google Cloud Platform (GCP)	Strong in data analytics and AI/ML tools.
+5️⃣ Why is DevOps important in the cloud?
+
+Answer:
+DevOps + Cloud together enable automation, scalability, and speed in software delivery.
+
+Key Reasons:
+
+Automates deployment and testing.
+
+Ensures faster software delivery.
+
+Improves team collaboration.
+
+Enables continuous integration & monitoring.
+
+Reduces manual effort and errors.
+
+Example: Using AWS + Jenkins to automatically deploy code after testing.
+
+6️⃣ Explain CI, CD, and Continuous Deployment.
+Concept	Full Form	Description
+CI (Continuous Integration)	Automatically merge and test code after every change.	
+CD (Continuous Delivery)	Keeps software ready for release at all times.	
+Continuous Deployment	Automatically pushes updates to production after tests pass.	
+
+Example:
+Developer commits → CI tests → CD deploys → app goes live automatically.
+
+7️⃣ What are some AWS services you know?
+Service	Description
+EC2	Virtual server for running applications.
+S3	Object storage for files and data.
+RDS	Managed relational database service.
+Lambda	Run code without managing servers (serverless).
+VPC	Virtual network for resources.
+CloudWatch	Monitoring and logging service.
+IAM	Controls user access and permissions.
+8️⃣ Write any 5 basic Linux commands with purpose.
+Command	Description
+pwd	Shows current working directory.
+ls	Lists files and folders.
+cd [dir]	Changes directory.
+mkdir [name]	Creates a new directory.
+rm [file]	Deletes a file.
+
+Bonus:
+cat [file] → Displays file content.
+
+9️⃣ What is the difference between Continuous Delivery and Continuous Deployment?
+Concept	Description
+Continuous Delivery	Code is tested and ready to be deployed, but human approval is needed before going live.
+Continuous Deployment	Code automatically goes live after successful testing, no human approval required.
+
+Example:
+
+Delivery → Manual deployment
+
+Deployment → Fully automatic deployment
+
+🔟 What tools are used for Continuous Monitoring?
+
+Answer:
+Popular tools for monitoring system health and performance include:
+
+AWS CloudWatch – Monitors AWS resources.
+
+Prometheus – Open-source monitoring system.
+
+Grafana – Visualizes metrics and graphs.
+
+ELK Stack (Elasticsearch, Logstash, Kibana) – For log analysis.
+
+Nagios – For network and server monitoring.
+
+Goal: Detect problems early and maintain uptime.
